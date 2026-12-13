@@ -1,0 +1,45 @@
+{
+  "entity": {
+    "fan": {
+      "purifier": { "default": "mdi:air-purifier" }
+    },
+    "sensor": {
+      "air_quality": { "default": "mdi:air-filter" },
+      "odor_level": { "default": "mdi:scent" },
+      "filter_life": { "default": "mdi:air-filter" },
+      "filter_days_left": { "default": "mdi:calendar-clock" },
+      "filter_type": { "default": "mdi:air-filter" },
+      "fault": { "default": "mdi:alert-circle-outline" },
+      "fan_run_time": { "default": "mdi:timer-outline" }
+    },
+    "binary_sensor": {
+      "filter_replacement": { "default": "mdi:air-filter" },
+      "pre_filter_cleaning": { "default": "mdi:vacuum-outline" },
+      "idle": { "default": "mdi:fan" },
+      "filter_tag": { "default": "mdi:nfc-variant" }
+    },
+    "switch": {
+      "display_lights": { "default": "mdi:led-on", "state": { "off": "mdi:led-off" } },
+      "button_beep": { "default": "mdi:volume-high", "state": { "off": "mdi:volume-off" } },
+      "child_lock": { "default": "mdi:lock", "state": { "off": "mdi:lock-open-variant" } },
+      "ionizer": { "default": "mdi:atom" },
+      "light_sensor": { "default": "mdi:brightness-auto" },
+      "filter_alerts": { "default": "mdi:bell-ring-outline", "state": { "off": "mdi:bell-off-outline" } },
+      "hourly_schedule": { "default": "mdi:calendar-clock" }
+    },
+    "select": {
+      "sensitivity": { "default": "mdi:tune-variant" },
+      "mood_light": { "default": "mdi:lightbulb-on-outline" }
+    },
+    "number": {
+      "shut_off_timer": { "default": "mdi:timer-off-outline" }
+    },
+    "text": {
+      "schedule": { "default": "mdi:calendar-text" },
+      "mood_light_colors": { "default": "mdi:palette" }
+    },
+    "button": {
+      "reset_filter_life": { "default": "mdi:restart" }
+    }
+  }
+}

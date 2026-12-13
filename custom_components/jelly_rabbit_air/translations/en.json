@@ -1,0 +1,155 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Rabbit Air",
+        "description": "Enter the purifier's address on your network and its user key. In the Rabbit Air app: open the purifier, choose Rename from the three-dot menu, then tap the device name to show the Thing ID and User key.",
+        "data": {
+          "host": "IP address",
+          "user_key": "User key"
+        },
+        "data_description": {
+          "host": "For example 192.168.1.50. Give the purifier a fixed address in your router so it does not change.",
+          "user_key": "32 characters, digits and the letters A to F."
+        }
+      },
+      "reconfigure": {
+        "title": "Rabbit Air",
+        "description": "Change the purifier's address or user key.",
+        "data": {
+          "host": "IP address",
+          "user_key": "User key"
+        }
+      }
+    },
+    "error": {
+      "invalid_user_key": "That user key is not valid. It is 32 characters, digits and the letters A to F.",
+      "invalid_host": "That address could not be reached. Check the IP address.",
+      "timeout_connect": "The purifier did not answer. Check the IP address and the user key, and that the purifier is on the same network as Home Assistant.",
+      "unknown": "Something unexpected went wrong. The Home Assistant log has the details."
+    },
+    "abort": {
+      "already_configured": "This purifier is already set up.",
+      "another_device": "That address belongs to a different purifier.",
+      "reconfigure_successful": "Saved."
+    }
+  },
+  "entity": {
+    "fan": {
+      "purifier": {
+        "state_attributes": {
+          "preset_mode": {
+            "state": {
+              "auto": "Auto",
+              "manual": "Manual",
+              "pollen": "Pollen"
+            }
+          }
+        }
+      }
+    },
+    "sensor": {
+      "air_quality": {
+        "name": "Air quality",
+        "state": {
+          "lowest": "Lowest",
+          "low": "Low",
+          "medium": "Medium",
+          "high": "High",
+          "highest": "Highest"
+        }
+      },
+      "odor_level": {
+        "name": "Odor level",
+        "state": {
+          "warming_up": "Sensor warming up",
+          "level_1": "1 of 4",
+          "level_2": "2 of 4",
+          "level_3": "3 of 4",
+          "level_4": "4 of 4"
+        }
+      },
+      "filter_life": { "name": "Filter life" },
+      "filter_days_left": { "name": "Filter days left" },
+      "filter_type": {
+        "name": "Filter type",
+        "state": {
+          "unknown": "Unknown",
+          "toxin_absorber": "Toxin Absorber",
+          "odor_remover": "Odor Remover",
+          "germ_defense": "Germ Defense",
+          "pet_allergy": "Pet Allergy"
+        }
+      },
+      "fault": {
+        "name": "Fault",
+        "state": {
+          "none": "None",
+          "dust_sensor": "Dust sensor",
+          "odor_sensor": "Odor sensor",
+          "dust_and_odor_sensors": "Dust and odor sensors",
+          "fan": "Fan",
+          "filter_tag": "Filter tag reader",
+          "door_sensor": "Front panel sensor"
+        }
+      },
+      "wifi_signal": { "name": "Wi-Fi signal" },
+      "fan_run_time": { "name": "Fan run time" }
+    },
+    "binary_sensor": {
+      "filter_replacement": {
+        "name": "Filter replacement",
+        "state": { "on": "Due", "off": "Not due" }
+      },
+      "pre_filter_cleaning": {
+        "name": "Pre-filter cleaning",
+        "state": { "on": "Due", "off": "Not due" }
+      },
+      "front_panel": {
+        "name": "Front panel",
+        "state": { "on": "Open", "off": "Closed" }
+      },
+      "room_light": {
+        "name": "Room light",
+        "state": { "on": "Bright", "off": "Dark" }
+      },
+      "idle": {
+        "name": "Fan",
+        "state": { "on": "Idle", "off": "Running" }
+      },
+      "filter_tag": {
+        "name": "Filter tag",
+        "state": { "on": "Read", "off": "Not read" }
+      }
+    },
+    "switch": {
+      "display_lights": { "name": "Display lights" },
+      "button_beep": { "name": "Button beep" },
+      "child_lock": { "name": "Child lock" },
+      "ionizer": { "name": "Ionizer" },
+      "light_sensor": { "name": "Light sensor" },
+      "filter_alerts": { "name": "Filter alerts" },
+      "hourly_schedule": { "name": "Hourly schedule" }
+    },
+    "select": {
+      "sensitivity": {
+        "name": "Air sensor sensitivity",
+        "state": { "high": "High", "medium": "Medium", "low": "Low" }
+      },
+      "mood_light": {
+        "name": "Mood light",
+        "state": { "off": "Off", "on": "On", "auto": "Auto" }
+      }
+    },
+    "number": {
+      "shut_off_timer": { "name": "Shut-off timer" }
+    },
+    "text": {
+      "schedule": { "name": "Schedule" },
+      "mood_light_colors": { "name": "Mood light colour values" }
+    },
+    "button": {
+      "reset_filter_life": { "name": "Reset filter life" }
+    }
+  }
+}

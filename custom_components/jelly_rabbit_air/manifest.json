@@ -1,0 +1,13 @@
+{
+  "domain": "jelly_rabbit_air",
+  "name": "Rabbit Air",
+  "after_dependencies": ["zeroconf"],
+  "codeowners": ["@jellyfiche"],
+  "config_flow": true,
+  "documentation": "https://github.com/jellyfiche/jelly-rabbit-air",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/jellyfiche/jelly-rabbit-air/issues",
+  "requirements": ["python-rabbitair==0.0.8"],
+  "version": "0.1.0"
+}
