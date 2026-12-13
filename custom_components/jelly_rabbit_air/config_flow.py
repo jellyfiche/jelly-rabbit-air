@@ -67,7 +67,8 @@ class RabbitAirConfigFlow(ConfigFlow, domain=DOMAIN):
         errors: dict[str, str] = {}
         if user_input is not None:
             host = user_input[CONF_HOST].strip()
-            token = user_input[FIELD_KEY].strip()
+            # The saved key is never shown in the form: an empty field keeps it.
+            token = user_input.get(FIELD_KEY, "").strip() or entry.data[CONF_ACCESS_TOKEN]
             try:
                 mac = await self._mac(host, token)
             except ValueError:
@@ -88,7 +89,7 @@ class RabbitAirConfigFlow(ConfigFlow, domain=DOMAIN):
         schema = vol.Schema(
             {
                 vol.Required(CONF_HOST, default=entry.data[CONF_HOST]): str,
-                vol.Required(FIELD_KEY, default=entry.data[CONF_ACCESS_TOKEN]): str,
+                vol.Optional(FIELD_KEY): str,
             }
         )
         return self.async_show_form(step_id="reconfigure", data_schema=schema, errors=errors)

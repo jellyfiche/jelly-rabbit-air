@@ -1,0 +1,2 @@
+58f8c859b623b39e09d8e18d72eec08b5be676ac custom_components/jelly_rabbit_air/brand/icon.png
+bfa13a644bcfbaaf7f3bbf765a1fec04f600578b custom_components/jelly_rabbit_air/brand/icon@2x.png

@@ -15,7 +15,7 @@
       },
       "reconfigure": {
         "title": "Rabbit Air",
-        "description": "Change the purifier's address or user key.",
+        "description": "Change the purifier's address or user key. Leave the user key empty to keep the saved one.",
         "data": {
           "host": "IP address",
           "user_key": "User key"
@@ -69,8 +69,12 @@
           "level_4": "4 of 4"
         }
       },
-      "filter_life": { "name": "Filter life" },
-      "filter_days_left": { "name": "Filter days left" },
+      "filter_life": {
+        "name": "Filter life"
+      },
+      "filter_days_left": {
+        "name": "Filter days left"
+      },
       "filter_type": {
         "name": "Filter type",
         "state": {
@@ -93,63 +97,115 @@
           "door_sensor": "Front panel sensor"
         }
       },
-      "wifi_signal": { "name": "Wi-Fi signal" },
-      "fan_run_time": { "name": "Fan run time" }
+      "wifi_signal": {
+        "name": "Wi-Fi signal"
+      },
+      "fan_run_time": {
+        "name": "Fan run time"
+      }
     },
     "binary_sensor": {
       "filter_replacement": {
         "name": "Filter replacement",
-        "state": { "on": "Due", "off": "Not due" }
+        "state": {
+          "on": "Due",
+          "off": "Not due"
+        }
       },
       "pre_filter_cleaning": {
         "name": "Pre-filter cleaning",
-        "state": { "on": "Due", "off": "Not due" }
+        "state": {
+          "on": "Due",
+          "off": "Not due"
+        }
       },
       "front_panel": {
         "name": "Front panel",
-        "state": { "on": "Open", "off": "Closed" }
+        "state": {
+          "on": "Open",
+          "off": "Closed"
+        }
       },
       "room_light": {
         "name": "Room light",
-        "state": { "on": "Bright", "off": "Dark" }
+        "state": {
+          "on": "Bright",
+          "off": "Dark"
+        }
       },
       "idle": {
         "name": "Fan",
-        "state": { "on": "Idle", "off": "Running" }
+        "state": {
+          "on": "Idle",
+          "off": "Running"
+        }
       },
       "filter_tag": {
         "name": "Filter tag",
-        "state": { "on": "Read", "off": "Not read" }
+        "state": {
+          "on": "Read",
+          "off": "Not read"
+        }
       }
     },
     "switch": {
-      "display_lights": { "name": "Display lights" },
-      "button_beep": { "name": "Button beep" },
-      "child_lock": { "name": "Child lock" },
-      "ionizer": { "name": "Ionizer" },
-      "light_sensor": { "name": "Light sensor" },
-      "filter_alerts": { "name": "Filter alerts" },
-      "hourly_schedule": { "name": "Hourly schedule" }
+      "display_lights": {
+        "name": "Display lights"
+      },
+      "button_beep": {
+        "name": "Button beep"
+      },
+      "child_lock": {
+        "name": "Child lock"
+      },
+      "ionizer": {
+        "name": "Ionizer"
+      },
+      "light_sensor": {
+        "name": "Light sensor"
+      },
+      "filter_alerts": {
+        "name": "Filter alerts"
+      },
+      "hourly_schedule": {
+        "name": "Hourly schedule"
+      }
     },
     "select": {
       "sensitivity": {
         "name": "Air sensor sensitivity",
-        "state": { "high": "High", "medium": "Medium", "low": "Low" }
+        "state": {
+          "high": "High",
+          "medium": "Medium",
+          "low": "Low"
+        }
       },
       "mood_light": {
         "name": "Mood light",
-        "state": { "off": "Off", "on": "On", "auto": "Auto" }
+        "state": {
+          "off": "Off",
+          "on": "On",
+          "auto": "Auto"
+        }
       }
     },
     "number": {
-      "shut_off_timer": { "name": "Shut-off timer" }
+      "shut_off_timer": {
+        "name": "Shut-off timer"
+      }
     },
     "text": {
-      "schedule": { "name": "Schedule" },
-      "mood_light_colors": { "name": "Mood light colour values" }
+      "schedule": {
+        "name": "Schedule"
+      },
+      "mood_light_colors": {
+        "name": "Mood light colour values"
+      }
     },
     "button": {
-      "reset_filter_life": { "name": "Reset filter life" }
+      "reset_filter_life": {
+        "name": "Reset filter life"
+      }
     }
   }
 }
