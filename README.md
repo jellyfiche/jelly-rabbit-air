@@ -1,4 +1,4 @@
-# Rabbit Air
+# Rabbit Air Local
 
 A Home Assistant custom integration for Rabbit Air air purifiers, over the local network. No cloud and
 no account: it talks to the purifier directly with the user key from the Rabbit Air app.
@@ -18,8 +18,8 @@ repository:
 
 1. In HACS, open the three-dot menu and choose **Custom repositories**.
 2. Add `https://github.com/jellyfiche/jelly-rabbit-air` with the type **Integration**.
-3. Find **Rabbit Air** in HACS, download it, and restart Home Assistant.
-4. Go to **Settings > Devices & services > Add integration**, choose **Rabbit Air** (the one from this
+3. Find **Rabbit Air Local** in HACS, download it, and restart Home Assistant.
+4. Go to **Settings > Devices & services > Add integration**, choose **Rabbit Air Local** (the one from this
    repository), and enter the purifier's IP address and user key.
 
 To find the user key, open the purifier in the Rabbit Air app, choose **Rename** from the three-dot

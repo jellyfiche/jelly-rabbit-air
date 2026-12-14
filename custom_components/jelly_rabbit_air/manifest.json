@@ -1,6 +1,6 @@
 {
   "domain": "jelly_rabbit_air",
-  "name": "Rabbit Air",
+  "name": "Rabbit Air Local",
   "after_dependencies": [
     "zeroconf"
   ],
@@ -15,5 +15,5 @@
   "requirements": [
     "python-rabbitair==0.0.8"
   ],
-  "version": "0.1.1"
+  "version": "0.1.2"
 }

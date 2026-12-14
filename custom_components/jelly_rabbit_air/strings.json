@@ -2,7 +2,7 @@
   "config": {
     "step": {
       "user": {
-        "title": "Rabbit Air",
+        "title": "Rabbit Air Local",
         "description": "Enter the purifier's address on your network and its user key. In the Rabbit Air app: open the purifier, choose Rename from the three-dot menu, then tap the device name to show the Thing ID and User key.",
         "data": {
           "host": "IP address",
@@ -14,7 +14,7 @@
         }
       },
       "reconfigure": {
-        "title": "Rabbit Air",
+        "title": "Rabbit Air Local",
         "description": "Change the purifier's address or user key. Leave the user key empty to keep the saved one.",
         "data": {
           "host": "IP address",
